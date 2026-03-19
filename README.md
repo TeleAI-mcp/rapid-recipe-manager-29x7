@@ -1,2 +1,3 @@
-# rapid-recipe-manager-29x7
-Automated issue comment bot repository
+# Rapid Recipe Manager 29X7
+
+Automated issue comment bot repository.
